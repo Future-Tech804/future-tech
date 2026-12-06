@@ -4,154 +4,365 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FUTURE TECH — Explore Tomorrow</title>
-<meta name="description" content="Discover AI tools, technology and innovation with Future Tech.">
+<meta name="description" content="Future Tech - Discover artificial intelligence, innovative tools and the technology of tomorrow.">
+<title>FUTURE TECH — Enter The Future</title>
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root{
+--blue:#38bdf8;
+--purple:#9875ff;
+--bg:#05060b;
+--panel:#101321;
+--muted:#a1a7bc;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#070b16;color:#f5f7ff;font-family:Arial,sans-serif;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-header{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:rgba(7,11,22,.94);border-bottom:1px solid #1c2943;position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
-.logo{font-size:23px;font-weight:900;letter-spacing:2px;color:#55c9ff}
-.logo span{color:white}
-nav{display:flex;gap:26px}
-nav a{font-size:14px;color:#b7c4db;transition:.3s}
-nav a:hover{color:#54caff}
-.menu{display:none;background:none;color:white;border:0;font-size:25px;cursor:pointer}
-.hero{min-height:570px;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 20px;background:radial-gradient(ellipse at 50% 45%,#173b70 0%,#101c39 32%,#070b16 72%);position:relative}
-.hero-content{max-width:850px}
-.tag{color:#60d4ff;letter-spacing:5px;font-size:12px;font-weight:bold}
-.hero h1{font-size:clamp(48px,8vw,85px);line-height:1.1;margin:25px 0}
-.hero h1 span{background:linear-gradient(90deg,#42caff,#9276ff);background-clip:text;color:transparent}
-.hero p{font-size:17px;color:#b7c6df;line-height:1.8;max-width:620px;margin:auto}
-.btn{display:inline-block;margin-top:32px;padding:15px 29px;background:linear-gradient(90deg,#168fff,#765cff);border-radius:8px;font-weight:bold;transition:.3s}
-.btn:hover{transform:translateY(-4px);box-shadow:0 8px 30px #168fff55}
-.stats{display:flex;justify-content:center;gap:60px;padding:30px 15px;background:#0b1224;border-top:1px solid #1d2b48;border-bottom:1px solid #1d2b48}
-.stat strong{display:block;color:#5bcaff;font-size:24px;text-align:center}
-.stat small{color:#9eacc4}
-section{padding:85px 8%}
-.heading{text-align:center;margin-bottom:40px}
-.heading h2{font-size:34px;margin-bottom:12px}
-.heading p{color:#9eacc4;line-height:1.7}
-.search{display:block;width:min(100%,500px);margin:0 auto 35px;padding:15px 18px;border-radius:9px;border:1px solid #304364;background:#101a30;color:white;font-size:15px;outline:none}
-.search:focus{border-color:#52caff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{padding:27px;background:linear-gradient(145deg,#121e36,#0c1428);border:1px solid #263956;border-radius:14px;transition:.3s}
-.card:hover{transform:translateY(-7px);border-color:#54caff;box-shadow:0 12px 30px #168fff16}
-.emoji{font-size:35px;margin-bottom:18px}
-.card h3{font-size:19px;margin-bottom:12px}
-.card p{font-size:14px;color:#a9b9d2;line-height:1.7}
-.card a{display:inline-block;color:#5bcaff;font-size:14px;font-weight:bold;margin-top:20px}
-.card a:hover{text-decoration:underline}
-.about{background:#0b1224}
-.feature{padding:35px;text-align:center;border:1px solid #263956;border-radius:14px;background:#101a30}
-.feature div{font-size:35px;margin-bottom:15px}
-.feature h3{margin-bottom:12px}
-.feature p{color:#a9b9d2;line-height:1.7;font-size:14px}
-footer{padding:35px 8%;text-align:center;border-top:1px solid #26334b;color:#899ab5}
-footer strong{color:#57caff}
-footer p{margin:10px 0;font-size:13px}
-.hidden{display:none}
-@media(max-width:650px){
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+background:var(--bg);color:white;
+font-family:Inter,Arial,sans-serif;
+overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit}
+.ambient{
+position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:
+radial-gradient(ellipse at 15% 15%,#172b6040,transparent 40%),
+radial-gradient(ellipse at 85% 40%,#6124a32b,transparent 40%),
+radial-gradient(ellipse at 50% 95%,#063f7040,transparent 40%);
+}
+.grid-bg{
+position:fixed;inset:0;z-index:-1;pointer-events:none;
+background-image:linear-gradient(#ffffff08 1px,transparent 1px),
+linear-gradient(90deg,#ffffff08 1px,transparent 1px);
+background-size:55px 55px;
+mask-image:linear-gradient(to bottom,black,transparent 85%);
+}
+header{
+position:sticky;top:0;z-index:100;
+height:78px;padding:0 8%;
+display:flex;align-items:center;justify-content:space-between;
+background:#080a13d9;backdrop-filter:blur(18px);
+border-bottom:1px solid #ffffff12;
+}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:30px}
+nav a{font-size:13px;color:#c2c7d8;transition:.3s}
+nav a:hover{color:var(--blue)}
+.nav-btn,.primary{
+background:linear-gradient(110deg,#168fff,#8354ff);
+padding:12px 20px;border-radius:8px;font-size:13px;font-weight:700;
+color:white;border:0;cursor:pointer;
+box-shadow:0 0 25px #438bff30;transition:.3s;
+}
+.nav-btn:hover,.primary:hover{transform:translateY(-3px);box-shadow:0 0 35px #438bff70}
+.menu{display:none;background:none;color:white;border:0;font-size:26px}
+.hero{
+min-height:650px;padding:110px 20px 100px;
+display:flex;justify-content:center;align-items:center;text-align:center;
+position:relative;
+}
+.hero-content{max-width:900px}
+.pill{
+display:inline-flex;align-items:center;gap:9px;
+padding:9px 15px;border:1px solid #5c86ff55;
+border-radius:30px;background:#14234a66;
+font-size:11px;letter-spacing:2px;color:#a9c9ff;
+}
+.dot{width:7px;height:7px;background:#54d8ff;border-radius:50%;box-shadow:0 0 12px #54d8ff}
+h1{
+font-size:clamp(48px,8vw,88px);
+font-weight:900;line-height:1.08;
+letter-spacing:-4px;margin:30px 0 20px;
+}
+.gradient{
+background:linear-gradient(100deg,#48d7ff,#788aff,#bc77ff);
+background-clip:text;color:transparent;
+}
+.hero p{max-width:640px;margin:auto;color:var(--muted);font-size:16px;line-height:1.9}
+.actions{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:35px}
+.secondary{
+padding:12px 22px;border:1px solid #ffffff30;border-radius:8px;
+font-size:13px;color:white;background:#ffffff08;transition:.3s;
+}
+.secondary:hover{border-color:var(--blue);background:#38bdf810}
+.hero-note{margin-top:60px;color:#737e99;font-size:11px;letter-spacing:2px}
+section{padding:95px 8%}
+.section-head{text-align:center;margin-bottom:48px}
+.eyebrow{color:var(--blue);font-size:11px;letter-spacing:3px;font-weight:800}
+.section-head h2{font-size:clamp(30px,5vw,45px);margin:15px 0}
+.section-head p{color:var(--muted);font-size:14px;line-height:1.8}
+.stats{
+display:grid;grid-template-columns:repeat(3,1fr);
+border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14;
+background:#ffffff05;padding:32px 8%;text-align:center;
+}
+.stat strong{font-size:28px;color:var(--blue);display:block}
+.stat span{color:#939bb1;font-size:12px;display:block;margin-top:8px}
+.toolbar{max-width:750px;margin:0 auto 35px}
+.search{
+width:100%;padding:17px 20px;border-radius:10px;
+background:#101321;border:1px solid #ffffff1c;
+color:white;font-size:14px;outline:none;
+}
+.search:focus{border-color:var(--blue);box-shadow:0 0 20px #38bdf81b}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.filter{
+padding:9px 16px;background:#111522;border:1px solid #ffffff18;
+color:#aab2c8;border-radius:25px;cursor:pointer;font-size:12px;
+}
+.filter.active,.filter:hover{background:#1b3154;border-color:var(--blue);color:white}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:19px}
+.card{
+position:relative;overflow:hidden;padding:26px;
+border:1px solid #ffffff16;border-radius:15px;
+background:linear-gradient(145deg,#151a2c,#0b0d17);
+transition:.35s;
+}
+.card:before{
+content:"";position:absolute;top:0;left:0;width:100%;height:1px;
+background:linear-gradient(90deg,transparent,#55c9ff,transparent);
+opacity:0;transition:.3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#5a8cff70;box-shadow:0 15px 45px #234a8c24}
+.card:hover:before{opacity:1}
+.card-icon{
+width:52px;height:52px;border-radius:13px;
+display:grid;place-items:center;font-size:25px;
+background:linear-gradient(135deg,#1c3b66,#37245f);
+margin-bottom:22px;
+}
+.card h3{font-size:17px;margin-bottom:10px}
+.card p{font-size:12px;color:var(--muted);line-height:1.8;min-height:43px}
+.card a{display:inline-block;color:var(--blue);font-size:12px;font-weight:700;margin-top:21px}
+.card a:hover{color:#bd9aff}
+.tag{
+position:absolute;top:23px;right:20px;
+font-size:9px;color:#a8b9ff;background:#24284b;
+padding:6px 9px;border-radius:20px;
+}
+.no-results{display:none;text-align:center;color:var(--muted);padding:30px}
+.innovation{background:linear-gradient(180deg,#080a13,#0c1020,#080a13)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{
+padding:32px 25px;background:#111525;
+border:1px solid #ffffff14;border-radius:14px;text-align:center;
+transition:.3s;
+}
+.feature:hover{border-color:#7a70ff80;transform:translateY(-5px)}
+.feature-icon{font-size:36px;margin-bottom:20px}
+.feature h3{font-size:17px;margin-bottom:12px}
+.feature p{color:var(--muted);font-size:12px;line-height:1.8}
+.banner{
+text-align:center;padding:60px 25px;
+border:1px solid #5b76ff50;border-radius:20px;
+background:radial-gradient(ellipse at 50% 100%,#3d2b8340,transparent 65%),#111526;
+}
+.banner h2{font-size:clamp(27px,4vw,40px);margin-bottom:15px}
+.banner p{color:var(--muted);font-size:14px;line-height:1.8}
+footer{
+padding:55px 8% 25px;border-top:1px solid #ffffff16;
+background:#070911;
+}
+.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.footer-about{max-width:350px}
+.footer-about p{color:var(--muted);font-size:12px;line-height:1.8;margin-top:14px}
+.footer-links h4{margin-bottom:16px;font-size:13px}
+.footer-links a{display:block;color:var(--muted);font-size:12px;margin:12px 0}
+.footer-links a:hover{color:var(--blue)}
+.copyright{border-top:1px solid #ffffff13;margin-top:40px;padding-top:22px;text-align:center;color:#778097;font-size:11px}
+@media(max-width:750px){
 header{padding:0 5%}
 .menu{display:block}
-nav{display:none;position:absolute;top:75px;left:0;width:100%;padding:22px;background:#0b1224;flex-direction:column;text-align:center;border-bottom:1px solid #263956}
+nav{
+display:none;position:absolute;top:78px;left:0;width:100%;
+padding:25px;background:#090d19;flex-direction:column;
+border-bottom:1px solid #ffffff20;
+}
 nav.open{display:flex}
-.hero{min-height:510px}
-.stats{gap:20px;flex-wrap:wrap}
-section{padding:65px 6%}
+nav a{padding:8px}
+.nav-btn{display:none}
+h1{letter-spacing:-2px}
+section{padding:75px 6%}
+.features{grid-template-columns:1fr}
+.stats{padding:25px 4%}
+.stat strong{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
 }
 </style>
 </head>
 <body>
+<div class="ambient"></div>
+<div class="grid-bg"></div>
 
 <header>
-<a href="#home" class="logo">FUTURE<span> TECH.</span></a>
-<button class="menu" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+<a href="#home" class="logo">FUTURE<span>TECH.</span></a>
+<button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
 <nav id="nav">
-<a href="#home" onclick="closeMenu()">Home</a>
-<a href="#tools" onclick="closeMenu()">AI Tools</a>
-<a href="#technology" onclick="closeMenu()">Technology</a>
-<a href="#about" onclick="closeMenu()">About</a>
+<a href="#home">Home</a>
+<a href="#tools">AI Tools</a>
+<a href="#innovation">Innovation</a>
+<a href="#about">About</a>
 </nav>
+<a href="#tools" class="nav-btn">Explore Tools ↗</a>
 </header>
 
 <main>
-<section class="hero" id="home">
+<div class="hero" id="home">
 <div class="hero-content">
-<div class="tag">WELCOME TO THE NEXT GENERATION</div>
-<h1>Discover the <span>Future.</span></h1>
-<p>Explore artificial intelligence, discover powerful digital tools and experience the technology shaping tomorrow.</p>
-<a href="#tools" class="btn">Explore AI Tools →</a>
+<div class="pill"><span class="dot"></span> THE FUTURE IS NOW</div>
+<h1>ENTER THE<br><span class="gradient">FUTURE.</span></h1>
+<p>Discover powerful AI tools, explore groundbreaking technology and unlock new possibilities in a world driven by innovation.</p>
+<div class="actions">
+<a href="#tools" class="primary">Explore AI Tools →</a>
+<a href="#innovation" class="secondary">Discover More ↗</a>
 </div>
-</section>
+<div class="hero-note">ARTIFICIAL INTELLIGENCE · TECHNOLOGY · INNOVATION</div>
+</div>
+</div>
 
 <div class="stats">
-<div class="stat"><strong>AI</strong><small>Artificial Intelligence</small></div>
-<div class="stat"><strong>TECH</strong><small>Innovation & Discovery</small></div>
-<div class="stat"><strong>∞</strong><small>Endless Possibilities</small></div>
+<div class="stat"><strong>AI</strong><span>Intelligence</span></div>
+<div class="stat"><strong>∞</strong><span>Possibilities</span></div>
+<div class="stat"><strong>NOW</strong><span>Innovation</span></div>
 </div>
 
 <section id="tools">
-<div class="heading">
-<h2>Explore AI Tools</h2>
-<p>Find useful platforms for creativity, productivity and learning.</p>
+<div class="section-head">
+<div class="eyebrow">YOUR DIGITAL TOOLKIT</div>
+<h2>Discover <span class="gradient">AI Tools.</span></h2>
+<p>Explore useful platforms for creativity, productivity and learning.</p>
 </div>
-<input class="search" id="search" type="search" placeholder="🔍 Search AI tools..." oninput="filterTools()">
-<div class="grid" id="toolGrid">
-<div class="card"><div class="emoji">🤖</div><h3>ChatGPT</h3><p>AI conversations, writing, learning and creative assistance.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
-<div class="card"><div class="emoji">✨</div><h3>Google Gemini</h3><p>Explore Google's artificial intelligence assistant.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
-<div class="card"><div class="emoji">🎨</div><h3>Canva</h3><p>Create graphics, presentations and creative designs.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
-<div class="card"><div class="emoji">🎬</div><h3>CapCut</h3><p>Edit videos and create engaging visual content.</p><a href="https://www.capcut.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
-<div class="card"><div class="emoji">💻</div><h3>Microsoft Copilot</h3><p>Discover an AI assistant for everyday tasks.</p><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
-<div class="card"><div class="emoji">🖼️</div><h3>Adobe Firefly</h3><p>Explore AI-powered creative image tools.</p><a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="toolbar">
+<input id="search" class="search" type="search" placeholder="⌕  Search AI tools..." oninput="filterTools()">
+<div class="filters">
+<button class="filter active" onclick="setCategory('all',this)">All Tools</button>
+<button class="filter" onclick="setCategory('chat',this)">AI Chat</button>
+<button class="filter" onclick="setCategory('creative',this)">Creative</button>
+<button class="filter" onclick="setCategory('productivity',this)">Productivity</button>
 </div>
-<p id="noResults" class="hidden" style="text-align:center;color:#9eacc4;margin-top:25px">No matching tools found.</p>
+</div>
+<div class="cards" id="cards">
+<article class="card" data-category="chat">
+<span class="tag">AI CHAT</span><div class="card-icon">🤖</div>
+<h3>ChatGPT</h3><p>Explore AI conversations, writing, learning and creative assistance.</p>
+<a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="chat">
+<span class="tag">AI CHAT</span><div class="card-icon">✨</div>
+<h3>Google Gemini</h3><p>Discover Google's AI assistant and its creative capabilities.</p>
+<a href="https://gemini.google.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="chat">
+<span class="tag">AI CHAT</span><div class="card-icon">🧠</div>
+<h3>Microsoft Copilot</h3><p>Explore an AI assistant for everyday tasks and ideas.</p>
+<a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="creative">
+<span class="tag">DESIGN</span><div class="card-icon">🎨</div>
+<h3>Canva</h3><p>Create presentations, graphics and stunning visual designs.</p>
+<a href="https://www.canva.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="creative">
+<span class="tag">VIDEO</span><div class="card-icon">🎬</div>
+<h3>CapCut</h3><p>Edit videos and create engaging digital content.</p>
+<a href="https://www.capcut.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="creative">
+<span class="tag">AI IMAGE</span><div class="card-icon">🖼️</div>
+<h3>Adobe Firefly</h3><p>Discover AI-powered image and creative design tools.</p>
+<a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="productivity">
+<span class="tag">CODING</span><div class="card-icon">💻</div>
+<h3>GitHub</h3><p>Explore code, software projects and developer resources.</p>
+<a href="https://github.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+<article class="card" data-category="productivity">
+<span class="tag">LEARNING</span><div class="card-icon">📚</div>
+<h3>Khan Academy</h3><p>Discover free educational lessons and learning resources.</p>
+<a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Explore platform ↗</a>
+</article>
+</div>
+<div class="no-results" id="noResults">No matching tools found. Try another search.</div>
 </section>
 
-<section id="technology" class="about">
-<div class="heading">
-<h2>Technology & Innovation</h2>
-<p>Discover the ideas transforming our digital world.</p>
+<section class="innovation" id="innovation">
+<div class="section-head">
+<div class="eyebrow">BEYOND THE ORDINARY</div>
+<h2>The World of <span class="gradient">Tomorrow.</span></h2>
+<p>Explore the technologies transforming the world around us.</p>
 </div>
-<div class="grid">
-<div class="feature"><div>🧠</div><h3>Artificial Intelligence</h3><p>Discover how AI can assist with learning, creativity and everyday tasks.</p></div>
-<div class="feature"><div>🌐</div><h3>Digital World</h3><p>Explore the internet, software and the connected world.</p></div>
-<div class="feature"><div>🚀</div><h3>Future Innovation</h3><p>Stay curious about emerging technologies and new possibilities.</p></div>
+<div class="features">
+<div class="feature"><div class="feature-icon">🧠</div><h3>Artificial Intelligence</h3><p>Discover how AI systems help people learn, create and solve problems.</p></div>
+<div class="feature"><div class="feature-icon">🌐</div><h3>Digital Evolution</h3><p>Explore software, the internet and our increasingly connected world.</p></div>
+<div class="feature"><div class="feature-icon">🚀</div><h3>Future Innovation</h3><p>Stay curious about robotics, emerging technology and new ideas.</p></div>
 </div>
 </section>
 
 <section id="about">
-<div class="heading">
-<h2>About Future Tech</h2>
-<p>Future Tech is a technology discovery platform built to make artificial intelligence and digital innovation easier to explore. Our mission is to inspire curiosity and help everyone discover tomorrow's technology.</p>
+<div class="banner">
+<div class="eyebrow">OUR VISION</div>
+<h2>Technology has <span class="gradient">no limits.</span></h2>
+<p>Future Tech is a technology discovery platform designed to make AI and digital innovation easier to explore. Discover, learn and imagine what's next.</p>
+<a href="#tools" class="primary" style="display:inline-block;margin-top:27px">Start Exploring →</a>
 </div>
 </section>
 </main>
 
 <footer>
-<strong>FUTURE TECH.</strong>
-<p>Exploring Tomorrow, Today.</p>
-<p>© 2026 Future Tech. All rights reserved.</p>
+<div class="footer-top">
+<div class="footer-about">
+<a href="#home" class="logo">FUTURE<span>TECH.</span></a>
+<p>Exploring tomorrow, today. Your gateway to artificial intelligence and digital innovation.</p>
+</div>
+<div class="footer-links">
+<h4>Explore</h4>
+<a href="#home">Home</a>
+<a href="#tools">AI Tools</a>
+<a href="#innovation">Innovation</a>
+</div>
+<div class="footer-links">
+<h4>Discover</h4>
+<a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT ↗</a>
+<a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini ↗</a>
+</div>
+</div>
+<div class="copyright">© 2026 FUTURE TECH. Built for the future.</div>
 </footer>
 
 <script>
 function toggleMenu(){
-document.getElementById("nav").classList.toggle("open");
+document.getElementById('nav').classList.toggle('open');
 }
-function closeMenu(){
-document.getElementById("nav").classList.remove("open");
+document.querySelectorAll('#nav a').forEach(link=>{
+link.addEventListener('click',()=>{
+document.getElementById('nav').classList.remove('open');
+});
+});
+let selectedCategory='all';
+function setCategory(category,button){
+selectedCategory=category;
+document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+filterTools();
 }
 function filterTools(){
-const query=document.getElementById("search").value.toLowerCase();
-const cards=document.querySelectorAll("#toolGrid .card");
-let visible=0;
-cards.forEach(card=>{
-const match=card.innerText.toLowerCase().includes(query);
-card.classList.toggle("hidden",!match);
-if(match)visible++;
+const query=document.getElementById('search').value.toLowerCase();
+let count=0;
+document.querySelectorAll('.card').forEach(card=>{
+const matchesText=card.innerText.toLowerCase().includes(query);
+const matchesCategory=selectedCategory==='all'||card.dataset.category===selectedCategory;
+const show=matchesText&&matchesCategory;
+card.style.display=show?'block':'none';
+if(show)count++;
 });
-document.getElementById("noResults").classList.toggle("hidden",visible!==0);
+document.getElementById('noResults').style.display=count?'none':'block';
 }
 </script>
 </body>
