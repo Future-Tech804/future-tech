@@ -4,374 +4,869 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Future Tech - Discover artificial intelligence, innovative tools and the technology of tomorrow.">
+<meta name="description" content="Future Tech - Explore AI tools and future technology.">
 <title>FUTURE TECH — Enter The Future</title>
-  <style>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --blue: #38bdf8;
+  --purple: #9875ff;
+  --bg: #05060b;
+  --panel: #101321;
+  --muted: #a1a7bc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: Inter, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 78px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #080a13ed;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  font-size: 13px;
+  color: #c2c7d8;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+.nav-btn, .primary {
+  background: linear-gradient(110deg, #168fff, #8354ff);
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  border: 0;
+  cursor: pointer;
+  box-shadow: 0 0 25px #438bff30;
+  transition: .3s;
+}
+
+.nav-btn:hover, .primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 35px #438bff70;
+}
+
+.menu {
+  display: none;
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* HERO */
+
 .hero {
+  min-height: 650px;
+  padding: 110px 20px 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
   background:
-    linear-gradient(rgba(5,6,11,.65), rgba(5,6,11,.85)),
+    linear-gradient(rgba(5,6,11,.55), rgba(5,6,11,.88)),
     url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600")
     center/cover no-repeat;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+.hero-content {
+  max-width: 900px;
+}
 
-:root{
---blue:#38bdf8;
---purple:#9875ff;
---bg:#05060b;
---panel:#101321;
---muted:#a1a7bc;
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  border: 1px solid #5c86ff55;
+  border-radius: 30px;
+  background: #14234a99;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #a9c9ff;
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-background:var(--bg);color:white;
-font-family:Inter,Arial,sans-serif;
-overflow-x:hidden;
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: #54d8ff;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #54d8ff;
 }
-a{text-decoration:none;color:inherit}
-button{font-family:inherit}
-.ambient{
-position:fixed;inset:0;z-index:-1;pointer-events:none;
-background:
-radial-gradient(ellipse at 15% 15%,#172b6040,transparent 40%),
-radial-gradient(ellipse at 85% 40%,#6124a32b,transparent 40%),
-radial-gradient(ellipse at 50% 95%,#063f7040,transparent 40%);
+
+h1 {
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -4px;
+  margin: 30px 0 20px;
 }
-.grid-bg{
-position:fixed;inset:0;z-index:-1;pointer-events:none;
-background-image:linear-gradient(#ffffff08 1px,transparent 1px),
-linear-gradient(90deg,#ffffff08 1px,transparent 1px);
-background-size:55px 55px;
-mask-image:linear-gradient(to bottom,black,transparent 85%);
+
+.gradient {
+  background: linear-gradient(100deg, #48d7ff, #788aff, #bc77ff);
+  background-clip: text;
+  color: transparent;
 }
-header{
-position:sticky;top:0;z-index:100;
-height:78px;padding:0 8%;
-display:flex;align-items:center;justify-content:space-between;
-background:#080a13d9;backdrop-filter:blur(18px);
-border-bottom:1px solid #ffffff12;
+
+.hero p {
+  max-width: 640px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
 }
-.logo{font-size:23px;font-weight:900;letter-spacing:2px}
-.logo span{color:var(--blue)}
-nav{display:flex;align-items:center;gap:30px}
-nav a{font-size:13px;color:#c2c7d8;transition:.3s}
-nav a:hover{color:var(--blue)}
-.nav-btn,.primary{
-background:linear-gradient(110deg,#168fff,#8354ff);
-padding:12px 20px;border-radius:8px;font-size:13px;font-weight:700;
-color:white;border:0;cursor:pointer;
-box-shadow:0 0 25px #438bff30;transition:.3s;
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 35px;
 }
-.nav-btn:hover,.primary:hover{transform:translateY(-3px);box-shadow:0 0 35px #438bff70}
-.menu{display:none;background:none;color:white;border:0;font-size:26px}
-.hero{
-min-height:650px;padding:110px 20px 100px;
-display:flex;justify-content:center;align-items:center;text-align:center;
-position:relative;
+
+.secondary {
+  padding: 12px 22px;
+  border: 1px solid #ffffff30;
+  border-radius: 8px;
+  font-size: 13px;
+  color: white;
+  background: #ffffff08;
+  transition: .3s;
 }
-.hero-content{max-width:900px}
-.pill{
-display:inline-flex;align-items:center;gap:9px;
-padding:9px 15px;border:1px solid #5c86ff55;
-border-radius:30px;background:#14234a66;
-font-size:11px;letter-spacing:2px;color:#a9c9ff;
+
+.secondary:hover {
+  border-color: var(--blue);
 }
-.dot{width:7px;height:7px;background:#54d8ff;border-radius:50%;box-shadow:0 0 12px #54d8ff}
-h1{
-font-size:clamp(48px,8vw,88px);
-font-weight:900;line-height:1.08;
-letter-spacing:-4px;margin:30px 0 20px;
+
+.hero-note {
+  margin-top: 60px;
+  color: #aab4d0;
+  font-size: 11px;
+  letter-spacing: 2px;
 }
-.gradient{
-background:linear-gradient(100deg,#48d7ff,#788aff,#bc77ff);
-background-clip:text;color:transparent;
+
+/* STATS */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #ffffff14;
+  border-bottom: 1px solid #ffffff14;
+  background: #ffffff05;
+  padding: 32px 8%;
+  text-align: center;
 }
-.hero p{max-width:640px;margin:auto;color:var(--muted);font-size:16px;line-height:1.9}
-.actions{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:35px}
-.secondary{
-padding:12px 22px;border:1px solid #ffffff30;border-radius:8px;
-font-size:13px;color:white;background:#ffffff08;transition:.3s;
+
+.stat strong {
+  font-size: 28px;
+  color: var(--blue);
+  display: block;
 }
-.secondary:hover{border-color:var(--blue);background:#38bdf810}
-.hero-note{margin-top:60px;color:#737e99;font-size:11px;letter-spacing:2px}
-section{padding:95px 8%}
-.section-head{text-align:center;margin-bottom:48px}
-.eyebrow{color:var(--blue);font-size:11px;letter-spacing:3px;font-weight:800}
-.section-head h2{font-size:clamp(30px,5vw,45px);margin:15px 0}
-.section-head p{color:var(--muted);font-size:14px;line-height:1.8}
-.stats{
-display:grid;grid-template-columns:repeat(3,1fr);
-border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14;
-background:#ffffff05;padding:32px 8%;text-align:center;
+
+.stat span {
+  color: #939bb1;
+  font-size: 12px;
+  display: block;
+  margin-top: 8px;
 }
-.stat strong{font-size:28px;color:var(--blue);display:block}
-.stat span{color:#939bb1;font-size:12px;display:block;margin-top:8px}
-.toolbar{max-width:750px;margin:0 auto 35px}
-.search{
-width:100%;padding:17px 20px;border-radius:10px;
-background:#101321;border:1px solid #ffffff1c;
-color:white;font-size:14px;outline:none;
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 95px 8%;
 }
-.search:focus{border-color:var(--blue);box-shadow:0 0 20px #38bdf81b}
-.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
-.filter{
-padding:9px 16px;background:#111522;border:1px solid #ffffff18;
-color:#aab2c8;border-radius:25px;cursor:pointer;font-size:12px;
+
+.section-head {
+  text-align: center;
+  margin-bottom: 48px;
 }
-.filter.active,.filter:hover{background:#1b3154;border-color:var(--blue);color:white}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:19px}
-.card{
-position:relative;overflow:hidden;padding:26px;
-border:1px solid #ffffff16;border-radius:15px;
-background:linear-gradient(145deg,#151a2c,#0b0d17);
-transition:.35s;
+
+.eyebrow {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 800;
 }
-.card:before{
-content:"";position:absolute;top:0;left:0;width:100%;height:1px;
-background:linear-gradient(90deg,transparent,#55c9ff,transparent);
-opacity:0;transition:.3s;
+
+.section-head h2 {
+  font-size: clamp(30px, 5vw, 45px);
+  margin: 15px 0;
 }
-.card:hover{transform:translateY(-7px);border-color:#5a8cff70;box-shadow:0 15px 45px #234a8c24}
-.card:hover:before{opacity:1}
-.card-icon{
-width:52px;height:52px;border-radius:13px;
-display:grid;place-items:center;font-size:25px;
-background:linear-gradient(135deg,#1c3b66,#37245f);
-margin-bottom:22px;
+
+.section-head p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
 }
-.card h3{font-size:17px;margin-bottom:10px}
-.card p{font-size:12px;color:var(--muted);line-height:1.8;min-height:43px}
-.card a{display:inline-block;color:var(--blue);font-size:12px;font-weight:700;margin-top:21px}
-.card a:hover{color:#bd9aff}
-.tag{
-position:absolute;top:23px;right:20px;
-font-size:9px;color:#a8b9ff;background:#24284b;
-padding:6px 9px;border-radius:20px;
+
+/* SEARCH AND FILTERS */
+
+.toolbar {
+  max-width: 750px;
+  margin: 0 auto 35px;
 }
-.no-results{display:none;text-align:center;color:var(--muted);padding:30px}
-.innovation{background:linear-gradient(180deg,#080a13,#0c1020,#080a13)}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feature{
-padding:32px 25px;background:#111525;
-border:1px solid #ffffff14;border-radius:14px;text-align:center;
-transition:.3s;
+
+.search {
+  width: 100%;
+  padding: 17px 20px;
+  border-radius: 10px;
+  background: #101321;
+  border: 1px solid #ffffff1c;
+  color: white;
+  font-size: 14px;
+  outline: none;
 }
-.feature:hover{border-color:#7a70ff80;transform:translateY(-5px)}
-.feature-icon{font-size:36px;margin-bottom:20px}
-.feature h3{font-size:17px;margin-bottom:12px}
-.feature p{color:var(--muted);font-size:12px;line-height:1.8}
-.banner{
-text-align:center;padding:60px 25px;
-border:1px solid #5b76ff50;border-radius:20px;
-background:radial-gradient(ellipse at 50% 100%,#3d2b8340,transparent 65%),#111526;
+
+.search:focus {
+  border-color: var(--blue);
 }
-.banner h2{font-size:clamp(27px,4vw,40px);margin-bottom:15px}
-.banner p{color:var(--muted);font-size:14px;line-height:1.8}
-footer{
-padding:55px 8% 25px;border-top:1px solid #ffffff16;
-background:#070911;
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
 }
-.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-.footer-about{max-width:350px}
-.footer-about p{color:var(--muted);font-size:12px;line-height:1.8;margin-top:14px}
-.footer-links h4{margin-bottom:16px;font-size:13px}
-.footer-links a{display:block;color:var(--muted);font-size:12px;margin:12px 0}
-.footer-links a:hover{color:var(--blue)}
-.copyright{border-top:1px solid #ffffff13;margin-top:40px;padding-top:22px;text-align:center;color:#778097;font-size:11px}
-@media(max-width:750px){
-header{padding:0 5%}
-.menu{display:block}
-nav{
-display:none;position:absolute;top:78px;left:0;width:100%;
-padding:25px;background:#090d19;flex-direction:column;
-border-bottom:1px solid #ffffff20;
+
+.filter {
+  padding: 9px 16px;
+  background: #111522;
+  border: 1px solid #ffffff18;
+  color: #aab2c8;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 12px;
 }
-nav.open{display:flex}
-nav a{padding:8px}
-.nav-btn{display:none}
-h1{letter-spacing:-2px}
-section{padding:75px 6%}
-.features{grid-template-columns:1fr}
-.stats{padding:25px 4%}
-.stat strong{font-size:22px}
+
+.filter.active, .filter:hover {
+  background: #1b3154;
+  border-color: var(--blue);
+  color: white;
 }
-@media(prefers-reduced-motion:reduce){
-*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
+
+/* AI TOOL CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 19px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #ffffff16;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #151a2c, #0b0d17);
+  transition: .35s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #5a8cff70;
+  box-shadow: 0 15px 45px #234a8c35;
+}
+
+.card-image {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 23px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+  min-height: 43px;
+}
+
+.card a {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 21px;
+}
+
+.card a:hover {
+  color: #bd9aff;
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 9px;
+  color: white;
+  background: #24284bdc;
+  padding: 7px 10px;
+  border-radius: 20px;
+}
+
+.no-results {
+  display: none;
+  text-align: center;
+  color: var(--muted);
+  padding: 30px;
+}
+
+/* INNOVATION */
+
+.innovation {
+  background: linear-gradient(180deg, #080a13, #0c1020, #080a13);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  overflow: hidden;
+  background: #111525;
+  border: 1px solid #ffffff14;
+  border-radius: 14px;
+  transition: .3s;
+}
+
+.feature:hover {
+  border-color: #7a70ff80;
+  transform: translateY(-5px);
+}
+
+.feature img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.feature-content {
+  padding: 25px;
+  text-align: center;
+}
+
+.feature h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ABOUT BANNER */
+
+.banner {
+  text-align: center;
+  padding: 60px 25px;
+  border: 1px solid #5b76ff50;
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 50% 100%, #3d2b8340, transparent 65%),
+    #111526;
+}
+
+.banner h2 {
+  font-size: clamp(27px, 4vw, 40px);
+  margin: 15px 0;
+}
+
+.banner p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 55px 8% 25px;
+  border-top: 1px solid #ffffff16;
+  background: #070911;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-about {
+  max-width: 350px;
+}
+
+.footer-about p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 14px;
+}
+
+.footer-links h4 {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.footer-links a {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.footer-links a:hover {
+  color: var(--blue);
+}
+
+.copyright {
+  border-top: 1px solid #ffffff13;
+  margin-top: 40px;
+  padding-top: 22px;
+  text-align: center;
+  color: #778097;
+  font-size: 11px;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+  header {
+    padding: 0 5%;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #090d19;
+    flex-direction: column;
+    border-bottom: 1px solid #ffffff20;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 8px;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+
+  section {
+    padding: 75px 6%;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    padding: 25px 4%;
+  }
+
+  .stat strong {
+    font-size: 22px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
 }
 </style>
 </head>
+
 <body>
-<div class="ambient"></div>
-<div class="grid-bg"></div>
 
 <header>
-<a href="#home" class="logo">FUTURE<span>TECH.</span></a>
-<button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
-<nav id="nav">
-<a href="#home">Home</a>
-<a href="#tools">AI Tools</a>
-<a href="#innovation">Innovation</a>
-<a href="#about">About</a>
-</nav>
-<a href="#tools" class="nav-btn">Explore Tools ↗</a>
+  <a href="#home" class="logo">FUTURE<span>TECH</span></a>
+
+  <button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#tools">AI Tools</a>
+    <a href="#innovation">Innovation</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <a href="#tools" class="nav-btn">Explore Tools ↗</a>
 </header>
 
 <main>
+
+<!-- HERO -->
 <div class="hero" id="home">
-<div class="hero-content">
-<div class="pill"><span class="dot"></span> THE FUTURE IS NOW</div>
-<h1>ENTER THE<br><span class="gradient">FUTURE.</span></h1>
-<p>Discover powerful AI tools, explore groundbreaking technology and unlock new possibilities in a world driven by innovation.</p>
-<div class="actions">
-<a href="#tools" class="primary">Explore AI Tools →</a>
-<a href="#innovation" class="secondary">Discover More ↗</a>
-</div>
-<div class="hero-note">ARTIFICIAL INTELLIGENCE · TECHNOLOGY · INNOVATION</div>
-</div>
+  <div class="hero-content">
+    <div class="pill">
+      <span class="dot"></span>
+      THE FUTURE IS NOW
+    </div>
+
+    <h1>
+      ENTER THE<br>
+      <span class="gradient">FUTURE</span>
+    </h1>
+
+    <p>
+      Discover powerful AI tools, explore groundbreaking technology
+      and unlock new possibilities in a world driven by innovation.
+    </p>
+
+    <div class="actions">
+      <a href="#tools" class="primary">Explore AI Tools →</a>
+      <a href="#innovation" class="secondary">Discover More ↗</a>
+    </div>
+
+    <div class="hero-note">
+      ARTIFICIAL INTELLIGENCE · TECHNOLOGY · INNOVATION
+    </div>
+  </div>
 </div>
 
+<!-- STATS -->
 <div class="stats">
-<div class="stat"><strong>AI</strong><span>Intelligence</span></div>
-<div class="stat"><strong>∞</strong><span>Possibilities</span></div>
-<div class="stat"><strong>NOW</strong><span>Innovation</span></div>
+  <div class="stat">
+    <strong>AI</strong>
+    <span>Intelligence</span>
+  </div>
+  <div class="stat">
+    <strong>∞</strong>
+    <span>Possibilities</span>
+  </div>
+  <div class="stat">
+    <strong>NOW</strong>
+    <span>Innovation</span>
+  </div>
 </div>
 
+<!-- AI TOOLS -->
 <section id="tools">
-<div class="section-head">
-<div class="eyebrow">YOUR DIGITAL TOOLKIT</div>
-<h2>Discover <span class="gradient">AI Tools.</span></h2>
-<p>Explore useful platforms for creativity, productivity and learning.</p>
-</div>
-<div class="toolbar">
-<input id="search" class="search" type="search" placeholder="⌕  Search AI tools..." oninput="filterTools()">
-<div class="filters">
-<button class="filter active" onclick="setCategory('all',this)">All Tools</button>
-<button class="filter" onclick="setCategory('chat',this)">AI Chat</button>
-<button class="filter" onclick="setCategory('creative',this)">Creative</button>
-<button class="filter" onclick="setCategory('productivity',this)">Productivity</button>
-</div>
-</div>
-<div class="cards" id="cards">
-<article class="card" data-category="chat">
-<span class="tag">AI CHAT</span><div class="card-icon">🤖</div>
-<h3>ChatGPT</h3><p>Explore AI conversations, writing, learning and creative assistance.</p>
-<a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="chat">
-<span class="tag">AI CHAT</span><div class="card-icon">✨</div>
-<h3>Google Gemini</h3><p>Discover Google's AI assistant and its creative capabilities.</p>
-<a href="https://gemini.google.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="chat">
-<span class="tag">AI CHAT</span><div class="card-icon">🧠</div>
-<h3>Microsoft Copilot</h3><p>Explore an AI assistant for everyday tasks and ideas.</p>
-<a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="creative">
-<span class="tag">DESIGN</span><div class="card-icon">🎨</div>
-<h3>Canva</h3><p>Create presentations, graphics and stunning visual designs.</p>
-<a href="https://www.canva.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="creative">
-<span class="tag">VIDEO</span><div class="card-icon">🎬</div>
-<h3>CapCut</h3><p>Edit videos and create engaging digital content.</p>
-<a href="https://www.capcut.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="creative">
-<span class="tag">AI IMAGE</span><div class="card-icon">🖼️</div>
-<h3>Adobe Firefly</h3><p>Discover AI-powered image and creative design tools.</p>
-<a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="productivity">
-<span class="tag">CODING</span><div class="card-icon">💻</div>
-<h3>GitHub</h3><p>Explore code, software projects and developer resources.</p>
-<a href="https://github.com/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-<article class="card" data-category="productivity">
-<span class="tag">LEARNING</span><div class="card-icon">📚</div>
-<h3>Khan Academy</h3><p>Discover free educational lessons and learning resources.</p>
-<a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Explore platform ↗</a>
-</article>
-</div>
-<div class="no-results" id="noResults">No matching tools found. Try another search.</div>
+
+  <div class="section-head">
+    <div class="eyebrow">YOUR DIGITAL TOOLKIT</div>
+    <h2>Discover <span class="gradient">AI Tools</span></h2>
+    <p>Explore useful platforms for creativity, productivity and learning.</p>
+  </div>
+
+  <div class="toolbar">
+    <input
+      id="search"
+      class="search"
+      type="search"
+      placeholder="⌕  Search AI tools..."
+      oninput="filterTools()"
+    >
+
+    <div class="filters">
+      <button class="filter active" onclick="setCategory('all',this)">All Tools</button>
+      <button class="filter" onclick="setCategory('chat',this)">AI Chat</button>
+      <button class="filter" onclick="setCategory('creative',this)">Creative</button>
+      <button class="filter" onclick="setCategory('productivity',this)">Productivity</button>
+    </div>
+  </div>
+
+  <div class="cards" id="cards">
+
+    <article class="card" data-category="chat">
+      <span class="tag">AI CHAT</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Artificial intelligence">
+      <div class="card-content">
+        <h3>ChatGPT</h3>
+        <p>Explore AI conversations, writing, learning and creative assistance.</p>
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="chat">
+      <span class="tag">AI CHAT</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1676299081847-824916de030a?w=700" alt="Digital AI technology">
+      <div class="card-content">
+        <h3>Google Gemini</h3>
+        <p>Discover Google's AI assistant and its creative capabilities.</p>
+        <a href="https://gemini.google.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="chat">
+      <span class="tag">AI CHAT</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700" alt="Robot technology">
+      <div class="card-content">
+        <h3>Microsoft Copilot</h3>
+        <p>Explore an AI assistant for everyday tasks and ideas.</p>
+        <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="creative">
+      <span class="tag">DESIGN</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=700" alt="Creative design workspace">
+      <div class="card-content">
+        <h3>Canva</h3>
+        <p>Create presentations, graphics and stunning visual designs.</p>
+        <a href="https://www.canva.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="creative">
+      <span class="tag">VIDEO</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700" alt="Video editing">
+      <div class="card-content">
+        <h3>CapCut</h3>
+        <p>Edit videos and create engaging digital content.</p>
+        <a href="https://www.capcut.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="creative">
+      <span class="tag">AI IMAGE</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=700" alt="Digital artwork">
+      <div class="card-content">
+        <h3>Adobe Firefly</h3>
+        <p>Discover AI-powered image and creative design tools.</p>
+        <a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="productivity">
+      <span class="tag">CODING</span>
+      <img class="card-image" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Computer technology">
+      <div class="card-content">
+        <h3>GitHub</h3>
+        <p>Explore code, software projects and developer resources.</p>
+        <a href="https://github.com/" target="_blank" rel="noopener">Explore platform ↗</a>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="no-results" id="noResults">
+    No matching tools found. Try another search.
+  </div>
+
 </section>
 
+<!-- INNOVATION -->
 <section class="innovation" id="innovation">
-<div class="section-head">
-<div class="eyebrow">BEYOND THE ORDINARY</div>
-<h2>The World of <span class="gradient">Tomorrow.</span></h2>
-<p>Explore the technologies transforming the world around us.</p>
-</div>
-<div class="features">
-<div class="feature"><div class="feature-icon">🧠</div><h3>Artificial Intelligence</h3><p>Discover how AI systems help people learn, create and solve problems.</p></div>
-<div class="feature"><div class="feature-icon">🌐</div><h3>Digital Evolution</h3><p>Explore software, the internet and our increasingly connected world.</p></div>
-<div class="feature"><div class="feature-icon">🚀</div><h3>Future Innovation</h3><p>Stay curious about robotics, emerging technology and new ideas.</p></div>
-</div>
+
+  <div class="section-head">
+    <div class="eyebrow">BEYOND THE ORDINARY</div>
+    <h2>The World of <span class="gradient">Tomorrow</span></h2>
+    <p>Explore the technologies transforming the world around us.</p>
+  </div>
+
+  <div class="features">
+
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Artificial intelligence">
+      <div class="feature-content">
+        <h3>Artificial Intelligence</h3>
+        <p>Discover how AI systems help people learn, create and solve problems.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Digital technology">
+      <div class="feature-content">
+        <h3>Digital Evolution</h3>
+        <p>Explore software, the internet and our increasingly connected world.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700" alt="Future robotics">
+      <div class="feature-content">
+        <h3>Future Innovation</h3>
+        <p>Stay curious about robotics, emerging technology and new ideas.</p>
+      </div>
+    </div>
+
+  </div>
 </section>
 
+<!-- ABOUT -->
 <section id="about">
-<div class="banner">
-<div class="eyebrow">OUR VISION</div>
-<h2>Technology has <span class="gradient">no limits.</span></h2>
-<p>Future Tech is a technology discovery platform designed to make AI and digital innovation easier to explore. Discover, learn and imagine what's next.</p>
-<a href="#tools" class="primary" style="display:inline-block;margin-top:27px">Start Exploring →</a>
-</div>
+  <div class="banner">
+    <div class="eyebrow">OUR VISION</div>
+    <h2>Technology has <span class="gradient">no limits</span></h2>
+    <p>
+      Future Tech is a technology discovery platform designed to make AI
+      and digital innovation easier to explore. Discover, learn and imagine
+      what's next.
+    </p>
+    <a href="#tools" class="primary" style="display:inline-block;margin-top:27px">
+      Start Exploring →
+    </a>
+  </div>
 </section>
+
 </main>
 
+<!-- FOOTER -->
 <footer>
-<div class="footer-top">
-<div class="footer-about">
-<a href="#home" class="logo">FUTURE<span>TECH.</span></a>
-<p>Exploring tomorrow, today. Your gateway to artificial intelligence and digital innovation.</p>
-</div>
-<div class="footer-links">
-<h4>Explore</h4>
-<a href="#home">Home</a>
-<a href="#tools">AI Tools</a>
-<a href="#innovation">Innovation</a>
-</div>
-<div class="footer-links">
-<h4>Discover</h4>
-<a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
-<a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT ↗</a>
-<a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini ↗</a>
-</div>
-</div>
-<div class="copyright">© 2026 FUTURE TECH. Built for the future.</div>
+  <div class="footer-top">
+
+    <div class="footer-about">
+      <a href="#home" class="logo">FUTURE<span>TECH</span></a>
+      <p>
+        Exploring tomorrow, today. Your gateway to artificial intelligence
+        and digital innovation.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="#home">Home</a>
+      <a href="#tools">AI Tools</a>
+      <a href="#innovation">Innovation</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Discover</h4>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT ↗</a>
+      <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini ↗</a>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © 2026 FUTURE TECH. Built for the future.
+  </div>
 </footer>
 
 <script>
-function toggleMenu(){
-document.getElementById('nav').classList.toggle('open');
+function toggleMenu() {
+  document.getElementById('nav').classList.toggle('open');
 }
-document.querySelectorAll('#nav a').forEach(link=>{
-link.addEventListener('click',()=>{
-document.getElementById('nav').classList.remove('open');
+
+document.querySelectorAll('#nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('nav').classList.remove('open');
+  });
 });
-});
-let selectedCategory='all';
-function setCategory(category,button){
-selectedCategory=category;
-document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-filterTools();
+
+let selectedCategory = 'all';
+
+function setCategory(category, button) {
+  selectedCategory = category;
+
+  document.querySelectorAll('.filter').forEach(b => {
+    b.classList.remove('active');
+  });
+
+  button.classList.add('active');
+  filterTools();
 }
-function filterTools(){
-const query=document.getElementById('search').value.toLowerCase();
-let count=0;
-document.querySelectorAll('.card').forEach(card=>{
-const matchesText=card.innerText.toLowerCase().includes(query);
-const matchesCategory=selectedCategory==='all'||card.dataset.category===selectedCategory;
-const show=matchesText&&matchesCategory;
-card.style.display=show?'block':'none';
-if(show)count++;
-});
-document.getElementById('noResults').style.display=count?'none':'block';
+
+function filterTools() {
+  const query = document.getElementById('search').value.toLowerCase();
+  let count = 0;
+
+  document.querySelectorAll('.card').forEach(card => {
+    const matchesText = card.innerText.toLowerCase().includes(query);
+    const matchesCategory =
+      selectedCategory === 'all' ||
+      card.dataset.category === selectedCategory;
+
+    const show = matchesText && matchesCategory;
+
+    card.style.display = show ? 'block' : 'none';
+
+    if (show) count++;
+  });
+
+  document.getElementById('noResults').style.display =
+    count ? 'none' : 'block';
 }
 </script>
+
 </body>
 </html>
