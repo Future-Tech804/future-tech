@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUTURE TECH | Explore Tomorrow</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#070b18;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202944;position:sticky;top:0;background:#090e20;z-index:10}
+.logo{font-size:24px;font-weight:900;color:#58c7ff;letter-spacing:2px}
+nav a{color:#c5d2e8;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#58c7ff}
+.hero{text-align:center;padding:115px 20px 100px;background:radial-gradient(ellipse at center,#173568 0%,#070b18 70%)}
+.tag{color:#61d5ff;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(42px,8vw,76px);margin:22px 0}
+h1 span{color:#62caff}
+.hero p{color:#b6c4dc;max-width:600px;margin:auto;line-height:1.8}
+.btn{display:inline-block;margin-top:30px;background:#168cff;color:white;padding:14px 28px;border-radius:7px;text-decoration:none;font-weight:bold}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:32px;margin-bottom:12px}
+.heading p,.card p{color:#a9b8d1;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#101a31;border:1px solid #263858;padding:27px;border-radius:13px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#55bdff}
+.emoji{font-size:32px;margin-bottom:18px}
+.card h3{margin-bottom:12px}
+.card a{display:inline-block;color:#60c9ff;text-decoration:none;margin-top:18px}
+.about{text-align:center;background:#0c1429}
+footer{text-align:center;padding:30px;color:#8796b0;border-top:1px solid #202944}
+#clock{color:#61d5ff;margin-top:18px}
+@media(max-width:600px){header{flex-direction:column;gap:16px}nav a{margin:0 7px;font-size:12px}.hero{padding:85px 18px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">FUTURE TECH.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#tools">AI Tools</a>
+<a href="#technology">Technology</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="tag">WELCOME TO TOMORROW</div>
+<h1>Explore the <span>Future.</span></h1>
+<p>Discover artificial intelligence, explore powerful digital tools and stay curious about the technology shaping our world.</p>
+<a class="btn" href="#tools">Explore AI Tools →</a>
+<div id="clock"></div>
+</div>
+
+<section id="tools">
+<div class="heading">
+<h2>Explore AI Tools</h2>
+<p>Discover useful artificial intelligence platforms.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="emoji">🤖</div><h3>ChatGPT</h3><p>Explore AI conversations, learning and creative ideas.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<div class="card"><div class="emoji">✨</div><h3>Google Gemini</h3><p>Discover Google's AI assistant and creative features.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<div class="card"><div class="emoji">🎨</div><h3>Canva</h3><p>Create designs, presentations and visual projects.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<div class="card"><div class="emoji">🎬</div><h3>CapCut</h3><p>Edit videos and create engaging content.</p><a href="https://www.capcut.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
+</div>
+</section>
+
+<section id="technology" class="about">
+<div class="heading">
+<h2>Technology & Innovation</h2>
+<p>The future is built through curiosity, creativity and innovation.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="emoji">🧠</div><h3>Artificial Intelligence</h3><p>Learn how machines can process information and assist people.</p></div>
+<div class="card"><div class="emoji">🌐</div><h3>Future of the Web</h3><p>Discover websites, digital experiences and the connected world.</p></div>
+<div class="card"><div class="emoji">🚀</div><h3>What's Next?</h3><p>Explore emerging ideas and technologies changing everyday life.</p></div>
+</div>
+</section>
+
+<section id="about">
+<div class="heading">
+<h2>About Future Tech</h2>
+<p>Future Tech is a technology discovery website created to make AI and digital innovation easier and more exciting to explore.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>© 2026 FUTURE TECH. All rights reserved.</p>
+<p style="margin-top:10px">Exploring Tomorrow, Today.</p>
+</footer>
+
+<script>
+function updateClock(){
+document.getElementById("clock").textContent=
+"Your journey into the future starts now · "+new Date().toLocaleDateString();
+}
+updateClock();
+</script>
+</body>
+</html>
