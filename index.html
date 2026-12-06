@@ -4,101 +4,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FUTURE TECH | Explore Tomorrow</title>
+<title>FUTURE TECH — Explore Tomorrow</title>
+<meta name="description" content="Discover AI tools, technology and innovation with Future Tech.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#070b18;color:#fff;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202944;position:sticky;top:0;background:#090e20;z-index:10}
-.logo{font-size:24px;font-weight:900;color:#58c7ff;letter-spacing:2px}
-nav a{color:#c5d2e8;text-decoration:none;margin-left:20px;font-size:14px}
-nav a:hover{color:#58c7ff}
-.hero{text-align:center;padding:115px 20px 100px;background:radial-gradient(ellipse at center,#173568 0%,#070b18 70%)}
-.tag{color:#61d5ff;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(42px,8vw,76px);margin:22px 0}
-h1 span{color:#62caff}
-.hero p{color:#b6c4dc;max-width:600px;margin:auto;line-height:1.8}
-.btn{display:inline-block;margin-top:30px;background:#168cff;color:white;padding:14px 28px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{padding:75px 8%}
+body{background:#070b16;color:#f5f7ff;font-family:Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+header{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:rgba(7,11,22,.94);border-bottom:1px solid #1c2943;position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px;color:#55c9ff}
+.logo span{color:white}
+nav{display:flex;gap:26px}
+nav a{font-size:14px;color:#b7c4db;transition:.3s}
+nav a:hover{color:#54caff}
+.menu{display:none;background:none;color:white;border:0;font-size:25px;cursor:pointer}
+.hero{min-height:570px;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 20px;background:radial-gradient(ellipse at 50% 45%,#173b70 0%,#101c39 32%,#070b16 72%);position:relative}
+.hero-content{max-width:850px}
+.tag{color:#60d4ff;letter-spacing:5px;font-size:12px;font-weight:bold}
+.hero h1{font-size:clamp(48px,8vw,85px);line-height:1.1;margin:25px 0}
+.hero h1 span{background:linear-gradient(90deg,#42caff,#9276ff);background-clip:text;color:transparent}
+.hero p{font-size:17px;color:#b7c6df;line-height:1.8;max-width:620px;margin:auto}
+.btn{display:inline-block;margin-top:32px;padding:15px 29px;background:linear-gradient(90deg,#168fff,#765cff);border-radius:8px;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 8px 30px #168fff55}
+.stats{display:flex;justify-content:center;gap:60px;padding:30px 15px;background:#0b1224;border-top:1px solid #1d2b48;border-bottom:1px solid #1d2b48}
+.stat strong{display:block;color:#5bcaff;font-size:24px;text-align:center}
+.stat small{color:#9eacc4}
+section{padding:85px 8%}
 .heading{text-align:center;margin-bottom:40px}
-.heading h2{font-size:32px;margin-bottom:12px}
-.heading p,.card p{color:#a9b8d1;line-height:1.7}
+.heading h2{font-size:34px;margin-bottom:12px}
+.heading p{color:#9eacc4;line-height:1.7}
+.search{display:block;width:min(100%,500px);margin:0 auto 35px;padding:15px 18px;border-radius:9px;border:1px solid #304364;background:#101a30;color:white;font-size:15px;outline:none}
+.search:focus{border-color:#52caff}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:#101a31;border:1px solid #263858;padding:27px;border-radius:13px;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#55bdff}
-.emoji{font-size:32px;margin-bottom:18px}
-.card h3{margin-bottom:12px}
-.card a{display:inline-block;color:#60c9ff;text-decoration:none;margin-top:18px}
-.about{text-align:center;background:#0c1429}
-footer{text-align:center;padding:30px;color:#8796b0;border-top:1px solid #202944}
-#clock{color:#61d5ff;margin-top:18px}
-@media(max-width:600px){header{flex-direction:column;gap:16px}nav a{margin:0 7px;font-size:12px}.hero{padding:85px 18px}}
+.card{padding:27px;background:linear-gradient(145deg,#121e36,#0c1428);border:1px solid #263956;border-radius:14px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#54caff;box-shadow:0 12px 30px #168fff16}
+.emoji{font-size:35px;margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:12px}
+.card p{font-size:14px;color:#a9b9d2;line-height:1.7}
+.card a{display:inline-block;color:#5bcaff;font-size:14px;font-weight:bold;margin-top:20px}
+.card a:hover{text-decoration:underline}
+.about{background:#0b1224}
+.feature{padding:35px;text-align:center;border:1px solid #263956;border-radius:14px;background:#101a30}
+.feature div{font-size:35px;margin-bottom:15px}
+.feature h3{margin-bottom:12px}
+.feature p{color:#a9b9d2;line-height:1.7;font-size:14px}
+footer{padding:35px 8%;text-align:center;border-top:1px solid #26334b;color:#899ab5}
+footer strong{color:#57caff}
+footer p{margin:10px 0;font-size:13px}
+.hidden{display:none}
+@media(max-width:650px){
+header{padding:0 5%}
+.menu{display:block}
+nav{display:none;position:absolute;top:75px;left:0;width:100%;padding:22px;background:#0b1224;flex-direction:column;text-align:center;border-bottom:1px solid #263956}
+nav.open{display:flex}
+.hero{min-height:510px}
+.stats{gap:20px;flex-wrap:wrap}
+section{padding:65px 6%}
+}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">FUTURE TECH.</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#tools">AI Tools</a>
-<a href="#technology">Technology</a>
-<a href="#about">About</a>
+<a href="#home" class="logo">FUTURE<span> TECH.</span></a>
+<button class="menu" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+<nav id="nav">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#tools" onclick="closeMenu()">AI Tools</a>
+<a href="#technology" onclick="closeMenu()">Technology</a>
+<a href="#about" onclick="closeMenu()">About</a>
 </nav>
 </header>
 
 <main>
-<div class="hero" id="home">
-<div class="tag">WELCOME TO TOMORROW</div>
-<h1>Explore the <span>Future.</span></h1>
-<p>Discover artificial intelligence, explore powerful digital tools and stay curious about the technology shaping our world.</p>
-<a class="btn" href="#tools">Explore AI Tools →</a>
-<div id="clock"></div>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tag">WELCOME TO THE NEXT GENERATION</div>
+<h1>Discover the <span>Future.</span></h1>
+<p>Explore artificial intelligence, discover powerful digital tools and experience the technology shaping tomorrow.</p>
+<a href="#tools" class="btn">Explore AI Tools →</a>
+</div>
+</section>
+
+<div class="stats">
+<div class="stat"><strong>AI</strong><small>Artificial Intelligence</small></div>
+<div class="stat"><strong>TECH</strong><small>Innovation & Discovery</small></div>
+<div class="stat"><strong>∞</strong><small>Endless Possibilities</small></div>
 </div>
 
 <section id="tools">
 <div class="heading">
 <h2>Explore AI Tools</h2>
-<p>Discover useful artificial intelligence platforms.</p>
+<p>Find useful platforms for creativity, productivity and learning.</p>
 </div>
-<div class="grid">
-<div class="card"><div class="emoji">🤖</div><h3>ChatGPT</h3><p>Explore AI conversations, learning and creative ideas.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
-<div class="card"><div class="emoji">✨</div><h3>Google Gemini</h3><p>Discover Google's AI assistant and creative features.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
-<div class="card"><div class="emoji">🎨</div><h3>Canva</h3><p>Create designs, presentations and visual projects.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
-<div class="card"><div class="emoji">🎬</div><h3>CapCut</h3><p>Edit videos and create engaging content.</p><a href="https://www.capcut.com/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<input class="search" id="search" type="search" placeholder="🔍 Search AI tools..." oninput="filterTools()">
+<div class="grid" id="toolGrid">
+<div class="card"><div class="emoji">🤖</div><h3>ChatGPT</h3><p>AI conversations, writing, learning and creative assistance.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="card"><div class="emoji">✨</div><h3>Google Gemini</h3><p>Explore Google's artificial intelligence assistant.</p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="card"><div class="emoji">🎨</div><h3>Canva</h3><p>Create graphics, presentations and creative designs.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="card"><div class="emoji">🎬</div><h3>CapCut</h3><p>Edit videos and create engaging visual content.</p><a href="https://www.capcut.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="card"><div class="emoji">💻</div><h3>Microsoft Copilot</h3><p>Discover an AI assistant for everyday tasks.</p><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
+<div class="card"><div class="emoji">🖼️</div><h3>Adobe Firefly</h3><p>Explore AI-powered creative image tools.</p><a href="https://firefly.adobe.com/" target="_blank" rel="noopener">Explore tool ↗</a></div>
 </div>
+<p id="noResults" class="hidden" style="text-align:center;color:#9eacc4;margin-top:25px">No matching tools found.</p>
 </section>
 
 <section id="technology" class="about">
 <div class="heading">
 <h2>Technology & Innovation</h2>
-<p>The future is built through curiosity, creativity and innovation.</p>
+<p>Discover the ideas transforming our digital world.</p>
 </div>
 <div class="grid">
-<div class="card"><div class="emoji">🧠</div><h3>Artificial Intelligence</h3><p>Learn how machines can process information and assist people.</p></div>
-<div class="card"><div class="emoji">🌐</div><h3>Future of the Web</h3><p>Discover websites, digital experiences and the connected world.</p></div>
-<div class="card"><div class="emoji">🚀</div><h3>What's Next?</h3><p>Explore emerging ideas and technologies changing everyday life.</p></div>
+<div class="feature"><div>🧠</div><h3>Artificial Intelligence</h3><p>Discover how AI can assist with learning, creativity and everyday tasks.</p></div>
+<div class="feature"><div>🌐</div><h3>Digital World</h3><p>Explore the internet, software and the connected world.</p></div>
+<div class="feature"><div>🚀</div><h3>Future Innovation</h3><p>Stay curious about emerging technologies and new possibilities.</p></div>
 </div>
 </section>
 
 <section id="about">
 <div class="heading">
 <h2>About Future Tech</h2>
-<p>Future Tech is a technology discovery website created to make AI and digital innovation easier and more exciting to explore.</p>
+<p>Future Tech is a technology discovery platform built to make artificial intelligence and digital innovation easier to explore. Our mission is to inspire curiosity and help everyone discover tomorrow's technology.</p>
 </div>
 </section>
 </main>
 
 <footer>
-<p>© 2026 FUTURE TECH. All rights reserved.</p>
-<p style="margin-top:10px">Exploring Tomorrow, Today.</p>
+<strong>FUTURE TECH.</strong>
+<p>Exploring Tomorrow, Today.</p>
+<p>© 2026 Future Tech. All rights reserved.</p>
 </footer>
 
 <script>
-function updateClock(){
-document.getElementById("clock").textContent=
-"Your journey into the future starts now · "+new Date().toLocaleDateString();
+function toggleMenu(){
+document.getElementById("nav").classList.toggle("open");
 }
-updateClock();
+function closeMenu(){
+document.getElementById("nav").classList.remove("open");
+}
+function filterTools(){
+const query=document.getElementById("search").value.toLowerCase();
+const cards=document.querySelectorAll("#toolGrid .card");
+let visible=0;
+cards.forEach(card=>{
+const match=card.innerText.toLowerCase().includes(query);
+card.classList.toggle("hidden",!match);
+if(match)visible++;
+});
+document.getElementById("noResults").classList.toggle("hidden",visible!==0);
+}
 </script>
 </body>
 </html>
