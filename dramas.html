@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drama Zone | FUTURE TECH</title>
+
+<style>
+:root {
+  --bg: #05060b;
+  --blue: #38bdf8;
+  --purple: #9875ff;
+  --card: #111322;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #090b16;
+  border-bottom: 1px solid #25233e;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  background: linear-gradient(90deg,var(--blue),var(--purple));
+  color: transparent;
+  background-clip: text;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 95px 20px;
+  text-align: center;
+  background:
+    linear-gradient(#05060bcc,#05060bdd),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(38px,7vw,65px);
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero p {
+  color: #c4c4d5;
+  font-size: 17px;
+}
+
+.container {
+  padding: 45px 7%;
+}
+
+.section-title {
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.section-title span {
+  color: var(--purple);
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 30px;
+  background: #111322;
+  color: white;
+  border: 1px solid #34304e;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #24243d;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card h3 {
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #aaaac0;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.play {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: linear-gradient(90deg,var(--blue),var(--purple));
+  color: #05060b;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.note {
+  color: #aaaac0;
+  margin-top: 30px;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  color: #888;
+  border-top: 1px solid #25233e;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FUTURE TECH</div>
+  <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+  <h1>DRAMA <span>ZONE</span></h1>
+  <p>Discover Pakistani dramas in one place.</p>
+</section>
+
+<main class="container">
+  <h2 class="section-title">🇵🇰 Pakistani <span>Dramas</span></h2>
+
+  <input
+    class="search"
+    id="search"
+    type="text"
+    placeholder="Search dramas..."
+    oninput="searchDramas()"
+  >
+
+  <div class="grid" id="dramaGrid">
+
+    <article class="card" data-name="Mann Jogi">
+      <img src="https://placehold.co/600x800/111322/38bdf8?text=Mann+Jogi" alt="Mann Jogi">
+      <div class="card-content">
+        <h3>Mann Jogi</h3>
+        <p>Pakistani Drama</p>
+        <a class="play" href="https://www.youtube.com/results?search_query=Mann+Jogi+official+full+episodes" target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-name="Kabhi Main Kabhi Tum">
+      <img src="https://placehold.co/600x800/111322/9875ff?text=Kabhi+Main+Kabhi+Tum" alt="Kabhi Main Kabhi Tum">
+      <div class="card-content">
+        <h3>Kabhi Main Kabhi Tum</h3>
+        <p>Pakistani Drama</p>
+        <a class="play" href="https://www.youtube.com/results?search_query=Kabhi+Main+Kabhi+Tum+official+full+episodes" target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-name="Jafaa">
+      <img src="https://placehold.co/600x800/111322/38bdf8?text=Jafaa" alt="Jafaa">
+      <div class="card-content">
+        <h3>Jafaa</h3>
+        <p>Pakistani Drama</p>
+        <a class="play" href="https://www.youtube.com/results?search_query=Jafaa+official+full+episodes" target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="note">
+    Episodes are accessed through YouTube search results. Watch videos from official channels. Availability and playback depend on the original publisher.
+  </p>
+</main>
+
+<footer>
+  © 2026 FUTURE TECH | Drama Zone
+</footer>
+
+<script>
+function searchDramas() {
+  const query = document.getElementById("search").value.toLowerCase();
+
+  document.querySelectorAll(".card").forEach(card => {
+    card.style.display = card.dataset.name.toLowerCase().includes(query)
+      ? "block"
+      : "none";
+  });
+}
+</script>
+
+</body>
+</html>
