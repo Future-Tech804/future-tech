@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Future Tech - Explore AI tools and future technology.">
-<title>FUTURE TECH — Enter The Future</title>
+<meta name="description" content="FUTURE TECH - Discover AI tools and futuristic technology.">
+<title>FUTURE TECH | Enter The Future</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
@@ -37,16 +37,18 @@ body {
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
+/* HEADER */
+
 header {
+  height: 78px;
+  padding: 0 8%;
   position: sticky;
   top: 0;
   z-index: 100;
-  height: 78px;
-  padding: 0 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -67,13 +69,13 @@ header {
 
 nav {
   display: flex;
-  align-items: center;
   gap: 30px;
+  align-items: center;
 }
 
 nav a {
-  font-size: 13px;
   color: #c2c7d8;
+  font-size: 13px;
   transition: .3s;
 }
 
@@ -82,21 +84,21 @@ nav a:hover {
 }
 
 .nav-btn, .primary {
-  background: linear-gradient(110deg, #168fff, #8354ff);
+  display: inline-block;
   padding: 12px 20px;
   border-radius: 8px;
+  background: linear-gradient(110deg,#168fff,#8354ff);
+  color: white;
   font-size: 13px;
   font-weight: 700;
-  color: white;
   border: 0;
   cursor: pointer;
-  box-shadow: 0 0 25px #438bff30;
   transition: .3s;
 }
 
 .nav-btn:hover, .primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 0 35px #438bff70;
+  box-shadow: 0 0 30px #438bff70;
 }
 
 .menu {
@@ -108,49 +110,52 @@ nav a:hover {
   cursor: pointer;
 }
 
-/* HERO */
+/* MAIN BACKGROUND */
 
 .hero {
-  min-height: 650px;
-  padding: 110px 20px 100px;
+  min-height: 660px;
+  padding: 110px 20px;
   display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
   position: relative;
   background:
-    linear-gradient(rgba(5,6,11,.55), rgba(5,6,11,.88)),
-    url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600")
+    linear-gradient(90deg,rgba(5,6,11,.65),rgba(5,6,11,.48),rgba(5,6,11,.78)),
+    linear-gradient(0deg,#05060b 0%,transparent 45%),
+    url("https://images.unsplash.com/photo-1672872476232-da16b45c9001?auto=format&fit=crop&w=2000&q=85")
     center/cover no-repeat;
 }
 
 .hero-content {
   max-width: 900px;
+  position: relative;
+  z-index: 1;
 }
 
 .pill {
   display: inline-flex;
-  align-items: center;
   gap: 9px;
-  padding: 9px 15px;
-  border: 1px solid #5c86ff55;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid #5c86ff66;
   border-radius: 30px;
   background: #14234a99;
+  color: #a9c9ff;
   font-size: 11px;
   letter-spacing: 2px;
-  color: #a9c9ff;
 }
 
 .dot {
   width: 7px;
   height: 7px;
-  background: #54d8ff;
   border-radius: 50%;
+  background: #54d8ff;
   box-shadow: 0 0 12px #54d8ff;
 }
 
 h1 {
-  font-size: clamp(48px, 8vw, 88px);
+  font-size: clamp(48px,8vw,88px);
   font-weight: 900;
   line-height: 1.08;
   letter-spacing: -4px;
@@ -158,7 +163,7 @@ h1 {
 }
 
 .gradient {
-  background: linear-gradient(100deg, #48d7ff, #788aff, #bc77ff);
+  background: linear-gradient(100deg,#48d7ff,#788aff,#bc77ff);
   background-clip: text;
   color: transparent;
 }
@@ -166,7 +171,7 @@ h1 {
 .hero p {
   max-width: 640px;
   margin: auto;
-  color: var(--muted);
+  color: #c0c8dc;
   font-size: 16px;
   line-height: 1.9;
 }
@@ -181,12 +186,11 @@ h1 {
 
 .secondary {
   padding: 12px 22px;
-  border: 1px solid #ffffff30;
+  border: 1px solid #ffffff40;
   border-radius: 8px;
   font-size: 13px;
   color: white;
-  background: #ffffff08;
-  transition: .3s;
+  background: #ffffff10;
 }
 
 .secondary:hover {
@@ -195,7 +199,7 @@ h1 {
 
 .hero-note {
   margin-top: 60px;
-  color: #aab4d0;
+  color: #c0c8dc;
   font-size: 11px;
   letter-spacing: 2px;
 }
@@ -204,28 +208,28 @@ h1 {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid #ffffff14;
-  border-bottom: 1px solid #ffffff14;
-  background: #ffffff05;
+  grid-template-columns: repeat(3,1fr);
   padding: 32px 8%;
   text-align: center;
+  background: #ffffff05;
+  border-top: 1px solid #ffffff14;
+  border-bottom: 1px solid #ffffff14;
 }
 
 .stat strong {
-  font-size: 28px;
-  color: var(--blue);
   display: block;
+  color: var(--blue);
+  font-size: 28px;
 }
 
 .stat span {
-  color: #939bb1;
-  font-size: 12px;
   display: block;
   margin-top: 8px;
+  color: #939bb1;
+  font-size: 12px;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
 
 section {
   padding: 95px 8%;
@@ -239,13 +243,13 @@ section {
 .eyebrow {
   color: var(--blue);
   font-size: 11px;
-  letter-spacing: 3px;
   font-weight: 800;
+  letter-spacing: 3px;
 }
 
 .section-head h2 {
-  font-size: clamp(30px, 5vw, 45px);
   margin: 15px 0;
+  font-size: clamp(30px,5vw,45px);
 }
 
 .section-head p {
@@ -254,7 +258,7 @@ section {
   line-height: 1.8;
 }
 
-/* SEARCH AND FILTERS */
+/* SEARCH */
 
 .toolbar {
   max-width: 750px;
@@ -304,30 +308,31 @@ section {
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-  gap: 19px;
+  grid-template-columns: repeat(auto-fit,minmax(235px,1fr));
+  gap: 22px;
 }
 
 .card {
   position: relative;
   overflow: hidden;
-  border: 1px solid #ffffff16;
+  border: 1px solid #ffffff18;
   border-radius: 15px;
-  background: linear-gradient(145deg, #151a2c, #0b0d17);
+  background: linear-gradient(145deg,#151a2c,#0b0d17);
   transition: .35s;
 }
 
 .card:hover {
   transform: translateY(-7px);
-  border-color: #5a8cff70;
+  border-color: #5a8cff90;
   box-shadow: 0 15px 45px #234a8c35;
 }
 
 .card-image {
   width: 100%;
-  height: 145px;
-  object-fit: cover;
+  height: 165px;
   display: block;
+  object-fit: cover;
+  background: linear-gradient(135deg,#102e55,#39215e);
 }
 
 .card-content {
@@ -335,23 +340,23 @@ section {
 }
 
 .card h3 {
-  font-size: 17px;
+  font-size: 18px;
   margin-bottom: 10px;
 }
 
 .card p {
-  font-size: 12px;
+  min-height: 45px;
   color: var(--muted);
+  font-size: 12px;
   line-height: 1.8;
-  min-height: 43px;
 }
 
 .card a {
   display: inline-block;
+  margin-top: 20px;
   color: var(--blue);
   font-size: 12px;
   font-weight: 700;
-  margin-top: 21px;
 }
 
 .card a:hover {
@@ -362,11 +367,12 @@ section {
   position: absolute;
   top: 12px;
   right: 12px;
-  font-size: 9px;
-  color: white;
-  background: #24284bdc;
+  z-index: 2;
   padding: 7px 10px;
   border-radius: 20px;
+  background: #24284bdc;
+  color: white;
+  font-size: 9px;
 }
 
 .no-results {
@@ -379,12 +385,12 @@ section {
 /* INNOVATION */
 
 .innovation {
-  background: linear-gradient(180deg, #080a13, #0c1020, #080a13);
+  background: linear-gradient(180deg,#080a13,#0c1020,#080a13);
 }
 
 .features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
   gap: 20px;
 }
 
@@ -406,6 +412,7 @@ section {
   height: 180px;
   object-fit: cover;
   display: block;
+  background: linear-gradient(135deg,#102e55,#39215e);
 }
 
 .feature-content {
@@ -414,8 +421,8 @@ section {
 }
 
 .feature h3 {
-  font-size: 17px;
   margin-bottom: 12px;
+  font-size: 17px;
 }
 
 .feature p {
@@ -424,21 +431,21 @@ section {
   line-height: 1.8;
 }
 
-/* ABOUT BANNER */
+/* ABOUT */
 
 .banner {
-  text-align: center;
   padding: 60px 25px;
+  text-align: center;
   border: 1px solid #5b76ff50;
   border-radius: 20px;
   background:
-    radial-gradient(ellipse at 50% 100%, #3d2b8340, transparent 65%),
+    radial-gradient(ellipse at 50% 100%,#3d2b8340,transparent 65%),
     #111526;
 }
 
 .banner h2 {
-  font-size: clamp(27px, 4vw, 40px);
   margin: 15px 0;
+  font-size: clamp(27px,4vw,40px);
 }
 
 .banner p {
@@ -467,10 +474,10 @@ footer {
 }
 
 .footer-about p {
+  margin-top: 14px;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.8;
-  margin-top: 14px;
 }
 
 .footer-links h4 {
@@ -480,9 +487,9 @@ footer {
 
 .footer-links a {
   display: block;
+  margin: 12px 0;
   color: var(--muted);
   font-size: 12px;
-  margin: 12px 0;
 }
 
 .footer-links a:hover {
@@ -490,9 +497,9 @@ footer {
 }
 
 .copyright {
-  border-top: 1px solid #ffffff13;
   margin-top: 40px;
   padding-top: 22px;
+  border-top: 1px solid #ffffff13;
   text-align: center;
   color: #778097;
   font-size: 11px;
@@ -500,7 +507,7 @@ footer {
 
 /* MOBILE */
 
-@media(max-width: 750px) {
+@media(max-width:750px) {
   header {
     padding: 0 5%;
   }
@@ -553,13 +560,6 @@ footer {
     font-size: 22px;
   }
 }
-
-@media(prefers-reduced-motion: reduce) {
-  *, *:before, *:after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-  }
-}
 </style>
 </head>
 
@@ -582,9 +582,11 @@ footer {
 
 <main>
 
-<!-- HERO -->
+<!-- HOMEPAGE -->
+
 <div class="hero" id="home">
   <div class="hero-content">
+
     <div class="pill">
       <span class="dot"></span>
       THE FUTURE IS NOW
@@ -608,10 +610,12 @@ footer {
     <div class="hero-note">
       ARTIFICIAL INTELLIGENCE · TECHNOLOGY · INNOVATION
     </div>
+
   </div>
 </div>
 
 <!-- STATS -->
+
 <div class="stats">
   <div class="stat">
     <strong>AI</strong>
@@ -628,6 +632,7 @@ footer {
 </div>
 
 <!-- AI TOOLS -->
+
 <section id="tools">
 
   <div class="section-head">
@@ -637,11 +642,12 @@ footer {
   </div>
 
   <div class="toolbar">
+
     <input
       id="search"
       class="search"
       type="search"
-      placeholder="⌕  Search AI tools..."
+      placeholder="⌕ Search AI tools..."
       oninput="filterTools()"
     >
 
@@ -651,13 +657,17 @@ footer {
       <button class="filter" onclick="setCategory('creative',this)">Creative</button>
       <button class="filter" onclick="setCategory('productivity',this)">Productivity</button>
     </div>
+
   </div>
 
   <div class="cards" id="cards">
 
     <article class="card" data-category="chat">
       <span class="tag">AI CHAT</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Artificial intelligence">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=85"
+        alt="Artificial intelligence"
+        loading="lazy">
       <div class="card-content">
         <h3>ChatGPT</h3>
         <p>Explore AI conversations, writing, learning and creative assistance.</p>
@@ -667,7 +677,10 @@ footer {
 
     <article class="card" data-category="chat">
       <span class="tag">AI CHAT</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1676299081847-824916de030a?w=700" alt="Digital AI technology">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1676299081847-824916de030a?auto=format&fit=crop&w=800&q=85"
+        alt="Digital AI technology"
+        loading="lazy">
       <div class="card-content">
         <h3>Google Gemini</h3>
         <p>Discover Google's AI assistant and its creative capabilities.</p>
@@ -677,7 +690,10 @@ footer {
 
     <article class="card" data-category="chat">
       <span class="tag">AI CHAT</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700" alt="Robot technology">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=85"
+        alt="Robot technology"
+        loading="lazy">
       <div class="card-content">
         <h3>Microsoft Copilot</h3>
         <p>Explore an AI assistant for everyday tasks and ideas.</p>
@@ -687,7 +703,10 @@ footer {
 
     <article class="card" data-category="creative">
       <span class="tag">DESIGN</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=700" alt="Creative design workspace">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=85"
+        alt="Creative design"
+        loading="lazy">
       <div class="card-content">
         <h3>Canva</h3>
         <p>Create presentations, graphics and stunning visual designs.</p>
@@ -697,7 +716,10 @@ footer {
 
     <article class="card" data-category="creative">
       <span class="tag">VIDEO</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700" alt="Video editing">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=85"
+        alt="Video editing"
+        loading="lazy">
       <div class="card-content">
         <h3>CapCut</h3>
         <p>Edit videos and create engaging digital content.</p>
@@ -707,7 +729,10 @@ footer {
 
     <article class="card" data-category="creative">
       <span class="tag">AI IMAGE</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=700" alt="Digital artwork">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=800&q=85"
+        alt="Digital artwork"
+        loading="lazy">
       <div class="card-content">
         <h3>Adobe Firefly</h3>
         <p>Discover AI-powered image and creative design tools.</p>
@@ -717,7 +742,10 @@ footer {
 
     <article class="card" data-category="productivity">
       <span class="tag">CODING</span>
-      <img class="card-image" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Computer technology">
+      <img class="card-image"
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85"
+        alt="Computer technology"
+        loading="lazy">
       <div class="card-content">
         <h3>GitHub</h3>
         <p>Explore code, software projects and developer resources.</p>
@@ -734,6 +762,7 @@ footer {
 </section>
 
 <!-- INNOVATION -->
+
 <section class="innovation" id="innovation">
 
   <div class="section-head">
@@ -745,7 +774,10 @@ footer {
   <div class="features">
 
     <div class="feature">
-      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Artificial intelligence">
+      <img
+        src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=85"
+        alt="Artificial intelligence"
+        loading="lazy">
       <div class="feature-content">
         <h3>Artificial Intelligence</h3>
         <p>Discover how AI systems help people learn, create and solve problems.</p>
@@ -753,7 +785,10 @@ footer {
     </div>
 
     <div class="feature">
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Digital technology">
+      <img
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85"
+        alt="Digital technology"
+        loading="lazy">
       <div class="feature-content">
         <h3>Digital Evolution</h3>
         <p>Explore software, the internet and our increasingly connected world.</p>
@@ -761,7 +796,10 @@ footer {
     </div>
 
     <div class="feature">
-      <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700" alt="Future robotics">
+      <img
+        src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=85"
+        alt="Robotics"
+        loading="lazy">
       <div class="feature-content">
         <h3>Future Innovation</h3>
         <p>Stay curious about robotics, emerging technology and new ideas.</p>
@@ -772,6 +810,7 @@ footer {
 </section>
 
 <!-- ABOUT -->
+
 <section id="about">
   <div class="banner">
     <div class="eyebrow">OUR VISION</div>
@@ -781,7 +820,7 @@ footer {
       and digital innovation easier to explore. Discover, learn and imagine
       what's next.
     </p>
-    <a href="#tools" class="primary" style="display:inline-block;margin-top:27px">
+    <a href="#tools" class="primary" style="margin-top:27px">
       Start Exploring →
     </a>
   </div>
@@ -790,7 +829,9 @@ footer {
 </main>
 
 <!-- FOOTER -->
+
 <footer>
+
   <div class="footer-top">
 
     <div class="footer-about">
@@ -820,6 +861,7 @@ footer {
   <div class="copyright">
     © 2026 FUTURE TECH. Built for the future.
   </div>
+
 </footer>
 
 <script>
@@ -852,6 +894,7 @@ function filterTools() {
 
   document.querySelectorAll('.card').forEach(card => {
     const matchesText = card.innerText.toLowerCase().includes(query);
+
     const matchesCategory =
       selectedCategory === 'all' ||
       card.dataset.category === selectedCategory;
